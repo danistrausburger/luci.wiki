@@ -1,42 +1,43 @@
-# Welcome to the luci wiki!
-## The Luci Language contains the following token types:
+# TV Show-themed Language Lexer Documentation
+
+## Overview
+Welcome to the documentation for the Luci lexer of the TV Show-themed language. This lexer is responsible for tokenizing code written in the language, recognizing various categories of tokens.
+
+## Token Types:
 ### Data Tokens
-* CharChar (character, A-Z, a-z)
-* Number (0-9)
-### Operations Tokens
-#### Arithmetic Tokens
-* Add + 
-* Subtract -
-* Multiplication *
-* Division /
-* Left Paren (
-* Right Paren )
+* 'NUMBER': Represents numeric literals (integers or floats).
 
-#### Comparison Tokens
+### Identifier Tokens
+* 'CHARCHAR': Represents identifiers (variable names).
+### Operation Tokens
+#### Arithmetic Operations
+* 'ADD' (+): Addition
+* 'SUB' (-): Subtraction
+* 'MULT' (*): Multiplication
+* 'DIV' (/): Division
 
-* Greater than Equal >=
-* Greater >
-* Less than Equal <=
-* Less <
-* Equals =?
-* Doesn't Equal ~=
-
-#### Logic Operations
-* Not ~
-* And &
-* Or |
+#### Comparison and Logic Operation
+* 'GREATER' (>): Greater than
+* 'LESS' (<): Less than
+* 'GREQUAL' (>=): Greater than or equal
+* 'LEQUAL' (<=): Less than or equal
+* 'ISNOT' (~=): Not equal to
+* 'EQUALS' (=?): Equality
+* 'NOT' (~): Logical NOT
+* 'AND' (&): Logical AND
+* 'OR' (|): Logical OR
 
 #### Assignment & Miscellaneous
-* Assignment <-
-* EOF - End of File
+* 'ASSIGN' (<-): Assignment
+* 'EOF' - End of File
 
 ### Keyword Tokens
-* if | IF
-* elif | ELIF
-* el | EL
-* scene | SCENE
-* every | EVERY
-* handle | HANDLE
-* ex | EX
-* action | ACTION
-* cut | CUT
+* 'IF'
+* 'ELIF'
+* 'EL'
+* 'SCENE'
+* 'EVERY'
+* 'HANDLE'
+* 'EX'
+* 'ACTION'
+* 'CUT'
