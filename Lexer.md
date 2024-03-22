@@ -15,6 +15,12 @@ Welcome to the documentation for the Luci lexer of the TV Show-themed language. 
 * 'SUB' (-): Subtraction
 * 'MULT' (*): Multiplication
 * 'DIV' (/): Division
+* 'ADDEQ' (+=): Addition Equals
+* 'SUBEQ' (-=): Subtract Equals
+* 'MULTEQ' (*=): Multiply Equals
+* 'DIVEQ' (/=): Divide Equals
+* 'INCR' (++): Increment
+* 'DECR' (--): Decrement
 
 #### Comparison and Logic Operation
 * 'GREATER' (>): Greater than
@@ -41,3 +47,10 @@ Welcome to the documentation for the Luci lexer of the TV Show-themed language. 
 * 'EX'
 * 'ACTION'
 * 'CUT'
+* 'CREATE'
+* 'TARTARUS'
+* 'TRUTH'
+* 'LIE'
+* 'DIE'
+* 'RETALIATE'
+* 'GATE'
