@@ -1,0 +1,43 @@
+# TV Show-themed Language Lexer Documentation
+
+## Overview
+Welcome to the documentation for the Luci lexer of the TV Show-themed language. This lexer is responsible for tokenizing code written in the language, recognizing various categories of tokens.
+
+## Token Types:
+### Data Tokens
+* 'NUMBER': Represents numeric literals (integers or floats).
+
+### Identifier Tokens
+* 'CHARCHAR': Represents identifiers (variable names).
+### Operation Tokens
+#### Arithmetic Operations
+* 'ADD' (+): Addition
+* 'SUB' (-): Subtraction
+* 'MULT' (*): Multiplication
+* 'DIV' (/): Division
+
+#### Comparison and Logic Operation
+* 'GREATER' (>): Greater than
+* 'LESS' (<): Less than
+* 'GREQUAL' (>=): Greater than or equal
+* 'LEQUAL' (<=): Less than or equal
+* 'ISNOT' (~=): Not equal to
+* 'EQUALS' (=?): Equality
+* 'NOT' (~): Logical NOT
+* 'AND' (&): Logical AND
+* 'OR' (|): Logical OR
+
+#### Assignment & Miscellaneous
+* 'ASSIGN' (<-): Assignment
+* 'EOF' - End of File
+
+### Keyword Tokens
+* 'IF'
+* 'ELIF'
+* 'EL'
+* 'SCENE'
+* 'EVERY'
+* 'HANDLE'
+* 'EX'
+* 'ACTION'
+* 'CUT'
