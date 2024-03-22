@@ -1,4 +1,4 @@
-# TV Show-themed Language Lexer Documentation
+# TV Show Themed Language Lexer Documentation
 
 ## Overview
 Welcome to the documentation for the Luci lexer of the TV Show-themed language. This lexer is responsible for tokenizing code written in the language, recognizing various categories of tokens.
