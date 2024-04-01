@@ -38,19 +38,19 @@ Welcome to the documentation for the Luci lexer of the TV Show-themed language. 
 * 'EOF' - End of File
 
 ### Keyword Tokens
-* 'IF'
-* 'ELIF'
-* 'EL'
-* 'SCENE'
-* 'EVERY'
-* 'HANDLE'
-* 'EX'
-* 'ACTION'
-* 'CUT'
-* 'CREATE'
-* 'TARTARUS'
-* 'TRUTH'
-* 'LIE'
-* 'DIE'
-* 'RETALIATE'
-* 'GATE'
+* 'IF' : if
+* 'ELIF' : else if
+* 'EL' : else
+* 'SCENE' : while
+* 'FROM', 'TO' : for (specifically, the beginning range to the end)
+* 'HANDLE' : switch
+* 'EX' : case
+* 'ACTION': { (beginning of code block)
+* 'CUT' : } (end of code block)
+* 'CREATE' : def (define a function)
+* 'TARTARUS' : null
+* 'TRUTH' : true
+* 'LIE' : false
+* 'DIE' : break
+* 'RETALIATE' : return
+* 'GATE' : exit
