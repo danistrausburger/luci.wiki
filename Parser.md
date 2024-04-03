@@ -1,6 +1,5 @@
 # Welcome to our Luci Parser!
 
-
 ## What it Does:
 Our parser works in collaboration with our lexer, which tokenizes user input to then be processed. This user input is compliant with the custom syntax found within the Luci project. Well-known programming staples, such as while and if, are incorporated with our custom-designed keywords. In addition to keywords, our project can process arithmetic, comparison, and logical operations. To understand more about the custom syntax, visit the Luci Lexer page, which has a complete list of tokens, keywords, and all the syntax specifics of our project.
 
@@ -12,25 +11,30 @@ This parser is meant to eventually be used for implementation, to make Luci into
 
 ## Assignments and Expressions
 ### Variable Assignments
+Assigns a value to a variable.
 Syntax: `variable_name <- expression`
 <br>Example: `x <- 0`
 
 ### Arithmetic Expressions
+Performs arithmetic operations.
 Syntax: `expression *operator* expression`
 <br>Examples: `x + 2`
 <br> `y * (3 - x)`
 
 ### Comparison Expressions
+Compares values.
 Syntax: `expression *comparison* expression`
 <br>Examples: `x < 5`
 <br>`y <= x`
 
 ### Grouping
+Groups expressions for precedence.
 Syntax: `(expression)`
 <br>Example: `(x + 2) * 3`
 
 ## Conditional Statements
 ### If-elif-el Declarations
+Controls program flow based on conditions.
 Syntax: `if (expression) action statement cut`
 <br>`if (expression) action statement cut elif (expression) action statement cut ...`
 <br>`if (expression) action statement cut el action statement cut`
@@ -38,9 +42,11 @@ Syntax: `if (expression) action statement cut`
 
 ## Loop Statements
 ### Scene Declarations
+Executes a block of code repeatedly while a condition is true.
 Syntax: `scene(expression) action statement cut`
 <br>Example: `scene(x < 5) action x <- x++ cut`
 
 ### From-to Declarations
+Iterates over a range of values.
 Syntax: `from (expression) to (expression) action statement cut`
 <br>Example: `from x to 5 action x <- x++ cut`
