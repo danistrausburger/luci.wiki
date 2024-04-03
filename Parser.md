@@ -1,9 +1,46 @@
 # Welcome to our Luci Parser!
 
 
-### What it Does:
-Our parser works in collaboration with our lexer, which tokenizes user input to then be processed. This user input is compliant with the custom syntax found within the Luci project. Well known programming staples, such as while and if, are incorporated with our custom-designed keywords. In addition to keywords, our project can process arithmetic, comparison, and logical operations. To understand more about the custom syntax, visit the Luci Lexer page, which has a complete list of tokens, keywords, and all the syntax specifics of our project.
+## What it Does:
+Our parser works in collaboration with our lexer, which tokenizes user input to then be processed. This user input is compliant with the custom syntax found within the Luci project. Well-known programming staples, such as while and if, are incorporated with our custom-designed keywords. In addition to keywords, our project can process arithmetic, comparison, and logical operations. To understand more about the custom syntax, visit the Luci Lexer page, which has a complete list of tokens, keywords, and all the syntax specifics of our project.
 
-The parser specifically takes in the tokenized user input and generates an Abstract Syntax Tree (AST) out of it. This tree is then returned back to the user, showing the now processed tokens.
+The parser specifically takes in the tokenized user input and generates an Abstract Syntax Tree (AST) out of it. This tree is then returned to the user, showing the now-processed tokens.
 
 This parser is meant to eventually be used for implementation, to make Luci into a functioning programming language.
+
+# Basic Syntax
+
+## Assignments and Expressions
+### Variable Assignments
+Syntax: `variable_name <- expression`
+<br>Example: `x <- 0`
+
+### Arithmetic Expressions
+Syntax: `expression *operator* expression`
+<br>Examples: `x + 2`
+<br> `y * (3 - x)`
+
+### Comparison Expressions
+Syntax: `expression *comparison* expression`
+<br>Examples: `x < 5`
+<br>`y <= x`
+
+### Grouping
+Syntax: `(expression)`
+<br>Example: `(x + 2) * 3`
+
+## Conditional Statements
+### If-elif-el Declarations
+Syntax: `if (expression) action statement cut`
+<br>`if (expression) action statement cut elif (expression) action statement cut ...`
+<br>`if (expression) action statement cut el action statement cut`
+<br>Example: `if (x < 5) action x <- 5 cut elif (x < 7) action x <- 7 cut el action x <- 0 cut`
+
+## Loop Statements
+### Scene Declarations
+Syntax: `scene(expression) action statement cut`
+<br>Example: `scene(x < 5) action x <- x++ cut`
+
+### From-to Declarations
+Syntax: `from (expression) to (expression) action statement cut`
+<br>Example: `from x to 5 action x <- x++ cut`
