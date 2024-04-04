@@ -47,7 +47,7 @@ Syntax: `if (expression) action statement cut`
 
 ### Deal-Ex Declarations
 Controls program flow based on conditions.
-Syntax: `deal (expression) action ex action statement cut cut
+Syntax: `deal (expression) action ex action statement cut cut`
 <br>`deal (expression) action ex action statement cut ex action statement cut... cut`
 <br>Example: `deal (x) action ex 5 action x <- x++ cut cut`
 
