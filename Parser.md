@@ -45,6 +45,12 @@ Syntax: `if (expression) action statement cut`
 <br>`if (expression) action statement cut el action statement cut`
 <br>Example: `if (x < 5) action x <- 5 cut elif (x < 7) action x <- 7 cut el action x <- 0 cut`
 
+### Deal-Ex Declarations
+Controls program flow based on conditions.
+Syntax: `deal (expression) action ex action statement cut cut
+<br>`deal (expression) action ex action statement cut ex action statement cut... cut`
+<br>Example: `deal (x) action ex 5 action x <- x++ cut cut`
+
 ## Loop Statements
 ### Scene Declarations
 Executes a block of code repeatedly while a condition is true.
