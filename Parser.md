@@ -27,6 +27,11 @@ Syntax: `expression *comparison* expression`
 <br>Examples: `x < 5`
 <br>`y <= x`
 
+### Logic Expressions
+Compares expressions.
+Syntax: `expression *logic* expression`
+<br>Examples: `(x < 6) & (y =? 8)`
+
 ### Grouping
 Groups expressions for precedence.
 Syntax: `(expression)`
