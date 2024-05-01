@@ -1,6 +1,6 @@
-# Welcome to the syntax for our Luci Language!
+# Syntax for the Luci Language
 
-## Purpose:
+## Purpose
 This page serves as guide for users to understand the structure of the Luci Language. Here, we will provide the syntax for each feature of our language as well as examples.
 
 ## Assignments and Expressions
