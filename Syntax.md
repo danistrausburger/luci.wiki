@@ -17,7 +17,7 @@ Negative numbers.
 
 ### Scripts
 String data types.
-<br>Syntax: `string <- "expression"`
+<br>Syntax: `"expression"`
 <br>Example: `var_name <- "This is a string."`
 
 ### Arithmetic Expressions
