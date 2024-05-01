@@ -8,33 +8,41 @@ The parser specifically takes in the tokenized user input and generates an Abstr
 This parser is meant to eventually be used for implementation, to make Luci into a functioning programming language.
 
 ## Grammar Rules
-Our grammar rules in the form of BNF describing what the syntax of our language follows.
-<br>`expression : IF LPAREN expression RPAREN ACTION expression CUT opt_el
+Our grammar rules in the form of BNF describing what the syntax of our language follows and analyzed by our parser.
+### If-elif-el Statements
+`expression : IF LPAREN expression RPAREN ACTION expression CUT opt_el
               | IF LPAREN expression RPAREN ACTION expression CUT elif_statements opt_el`
 <br>`elif_statements : elif_statement
                     | elif_statements elif_statement`
 <br>`elif_statement : ELIF LPAREN expression RPAREN ACTION expression CUT`
 <br>`opt_el : EL ACTION expression CUT`
-<br>`expression : SCENE LPAREN expression RPAREN ACTION expression CUT`
-<br>`expression : FROM LPAREN expression RPAREN TO LPAREN expression RPAREN ACTION expression CUT` 
-<br>`expression : DEAL LPAREN expression RPAREN ACTION ex_list CUT`
+### Scene Loop Statements
+`expression : SCENE LPAREN expression RPAREN ACTION expression CUT`
+### From_to Loop Statements
+`expression : FROM LPAREN expression RPAREN TO LPAREN expression RPAREN ACTION expression CUT` 
+### Deal_ex Statements
+`expression : DEAL LPAREN expression RPAREN ACTION ex_list CUT`
 <br>`ex_list : ex_list ex
         | ex`
 <br>`ex : EX expression ACTION expression CUT`
-<br>`expression : expression ADD expression
+### Arithmetic
+`expression : expression ADD expression
                 | expression SUB expression
                 | expression MULT expression
                 | expression DIV expression`
- <br>`expression : expression LESS expression
+### Comparisons
+`expression : expression LESS expression
                 | expression GREATER expression
                 | expression LEQUAL expression
                 | expression GREQUAL expression
                 | expression EQUALS expression
                 | expression ISNOT expression`
-<br>`expression : expression AND expression
+### Logic
+`expression : expression AND expression
                | expression OR expression
                | NOT expression`
-<br>`expression : SCRIPT`
+### Data types and Assignments
+`expression : SCRIPT`
 <br>`expression : CHARCHAR ASSIGN expression
                | CHARCHAR INCR
                | CHARCHAR DECR`
