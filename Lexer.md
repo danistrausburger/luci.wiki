@@ -16,10 +16,6 @@ Welcome to the documentation for the Luci lexer of the TV Show-themed language. 
 * 'SUB' (-): Subtraction
 * 'MULT' (*): Multiplication
 * 'DIV' (/): Division
-* 'ADDEQ' (+=): Addition Equals
-* 'SUBEQ' (-=): Subtract Equals
-* 'MULTEQ' (*=): Multiply Equals
-* 'DIVEQ' (/=): Divide Equals
 * 'INCR' (++): Increment
 * 'DECR' (--): Decrement
 
@@ -48,10 +44,7 @@ Welcome to the documentation for the Luci lexer of the TV Show-themed language. 
 * 'EX' : case
 * 'ACTION': { (beginning of code block)
 * 'CUT' : } (end of code block)
-* 'CREATE' : def (define a function)
 * 'TARTARUS' : null
 * 'TRUTH' : true
 * 'LIE' : false
 * 'DIE' : break
-* 'RETALIATE' : return
-* 'GATE' : exit
