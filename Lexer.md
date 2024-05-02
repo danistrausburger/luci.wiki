@@ -5,7 +5,7 @@ Welcome to the documentation for the Luci lexer of the TV Show-themed language. 
 
 ## Token Types:
 ### Data Tokens
-* 'NUMBER': Represents numeric literals (integers or floats).
+* 'NUMBER': Represents numeric literals (floats).
 * 'SCRIPT': Represents strings.
 
 ### Identifier Tokens
